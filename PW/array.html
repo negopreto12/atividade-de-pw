@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    // PUSH
+        var  nome = [];
+
+nome.push(2);
+nome.push(11);
+nome.push(8);
+nome.push(4);
+nome.push(6);
+nome.push(45);
+nome.push(44);
+nome.push(1);
+nome.push(7);
+nome.push(10);
+document.write(nome + "<br>");
+
+// POP
+nome.pop();
+nome.pop();
+nome.pop();
+nome.pop();
+nome.pop();
+document.write(nome + "<br>");
+
+// SORT
+nome.sort()
+document.write(nome + "<br>");
+
+// REDUCE
+var total = nome.reduce((acumulador,  valorAtual) =>{
+    return acumulador + valorAtual;
+}, 0);
+document.write(total); 
+
+// FOREACH
+const numeros = [1, 2, 3, 4];
+numeros.forEach((numero) => {
+    document.write(numero + "<br>");
+});
+
+// FILTER
+const money = [1000, 45, 200, 400]
+const maiores = money.filter((n) => n > 100);
+document.write(maiores + "<br>");
+
+// FIND
+ const mon = [100, 500, 2000]
+ const ma = mon.find((n) => n > 200);
+ document.write(ma); 
+
+ // LENGTH
+ const quantidade = [1, 2, 3, 4]
+ document.write(quantidade. length);
+
+// SPLICE
+ const num = [10,20,40,50]
+ num.splice(1,2);
+ document.write(num);
+
+// OBJETO
+ const aluno =[
+    {nome: "manu" , idade: 15, curso: "INF"},
+    {nome: "luh" , idade: 15, curso: "INF"},
+    {nome: "alexandre" , idade: 17, curso: "INF"},
+    {nome: "duda" , idade: 15, curso: "INF"},
+    {nome: "rafa" , idade: 15, curso: "INF"},
+    {nome: "carla" , idade: 15, curso: "INF"},
+    {nome: "eloa" , idade: 15, curso: "INF"},
+    {nome: "levy" , idade: 15, curso: "INF"},
+    {nome: "ariel" , idade: 15, curso: "INF"},
+    {nome: "vitor" , idade: 15, curso: "INF"},
+
+// ARQUIVO
+     "produtos" [
+    {
+      
+      "nome": "Notebook Gamer",
+      "categoria": "Informática",
+      "preco": 5499.90,
+      "estoque": 12
+    },
+    {
+      
+      "nome": "Mouse Sem Fio",
+      "categoria": "Acessórios",
+      "preco": 89.90,
+      "estoque": 45
+    },
+    {
+      
+      "nome": "Teclado Mecânico",
+      "categoria": "Acessórios",
+      "preco": 299.99,
+      "estoque": 20
+    },
+    {
+      "nome": "Monitor 27 Polegadas",
+      "categoria": "Monitores",
+      "preco": 1299.00,
+      "estoque": 8
+    },
+    {
+      "nome": "Headset Gamer",
+      "categoria": "Áudio",
+      "preco": 249.50,
+      "estoque": 30
+    },
+    {
+      "nome": "Smartphone Android",
+      "categoria": "Celulares",
+      "preco": 2199.99,
+      "estoque": 15
+    },
+    {
+      "nome": "Smartwatch",
+      "categoria": "Wearables",
+      "preco": 799.90,
+      "estoque": 18
+    },
+    {
+      "nome": "Caixa de Som Bluetooth",
+      "categoria": "Áudio",
+      "preco": 179.90,
+      "estoque": 25
+    },
+     {
+      "nome": "Cadeira Gamer",
+      "categoria": "Móveis",
+      "preco": 999.00,
+      "estoque": 10
+    },
+    {
+      "nome": "Webcam Full HD",
+      "categoria": "Periféricos",
+      "preco": 159.90,
+      "estoque": 22
+    }
+  ]
+ ]
+    </script>
+</body>
+</html>
+
+

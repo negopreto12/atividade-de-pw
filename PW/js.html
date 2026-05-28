@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Exemplo Botões com Eventos</title>
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+    }
+    button {
+      padding: 15px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    #b1 { background-color: aqua; }
+    #b2 { background-color: pink; }
+    #b3 { background-color: yellow; }
+    #b4 { background-color: lightgreen; }
+    #b5 { background-color: orange; }
+    #b6 { background-color: lightcoral; }
+    #b7 { background-color: lightblue; }
+    #b8 { background-color: violet; }
+    #b9 { background-color: lightgray; }
+    #b10 { background-color: gold; }
+  </style>
+</head>
+<body>
+
+    <button id="b1">Clique aqui</button>
+    <button id="b2">passe o mouse</button>
+    <button id="b3">tire o mouse</button>
+    <button id="b4">click</button>
+    <button id="b5">Blur</button>
+    <button id="b6">Mouse down</button>
+  
+    <button id="b7">Mouse up</button>
+    <button id="b8">Double Click</button>
+    <button id="b9">Alterar texto</button>
+    <button id="b10">Mudar cor</button>
+    
+
+    <script>
+      //  Clique // se 
+      document.getElementById("b1").onclick = function() {
+        alert("Você clicou no botão 1!")
+      }
+
+      //  Mouse sobre
+      document.getElementById("b2").onmouseover = function() {
+        alert("Você passou o mouse no botão 2!")
+      }
+
+      //  Mouse sai
+      document.getElementById("b3").onmouseout = function() {
+        alert("O mouse saiu do botão 3!")
+      }
+
+      //  Focus (quando seleciona com tab ou clique)
+      document.getElementById("b4").onfocus = function() {
+        alert("Botão 4 em foco!")
+      }
+
+      //  Blur (quando perde foco)
+      document.getElementById("b5").onblur = function() {
+        alert("Botão 5 perdeu o foco!")
+      }
+
+      //  Mouse down (pressionar botão do mouse)
+      document.getElementById("b6").onmousedown = function() {
+        alert("Você pressionou o botão 6!")
+      }
+
+      //  Mouse up (soltar botão do mouse)
+      document.getElementById("b7").onmouseup = function() {
+        alert("Você soltou o botão 7!")
+      }
+
+      //  Double click
+      document.getElementById("b8").ondblclick = function() {
+        alert("Você deu duplo clique no botão 8!")
+      }
+
+      // Alterar texto do botão
+      document.getElementById("b9").onclick = function() {
+        this.textContent = "Texto alterado!"
+      }
+
+      //  Mudar cor do botão
+      document.getElementById("b10").onclick = function() {
+        this.style.backgroundColor = "red"
+      }
+
+      // Opcional: evento quando a página carregar
+      window.onload = function() {
+        console.log("Página carregada com sucesso!")
+      }
+    </script>
+</body>
+</html>
